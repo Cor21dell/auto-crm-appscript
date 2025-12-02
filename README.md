@@ -53,19 +53,3 @@ This repository contains the Google Apps Script code for an internal investor-ou
 
 ---
 
-## Repository Structure (Example)
-
-Your file names may differ, but a typical layout looks like:
-
-```text
-.
-├─ appsscript.json        # Apps Script manifest (scopes, time zone, etc.)
-├─ Code.gs                # Entry points, triggers, setup helpers
-├─ gmailHandlers.gs       # Gmail label scanning, queueing, message retrieval
-├─ parsing.gs             # OpenAI integration + parsing logic
-├─ sheets.gs              # Read/write helpers for Sheets (Investor Data, Settings, Debug)
-├─ dashboard.gs           # Aggregations + dashboard update helpers
-└─ README.md
-
-
-
